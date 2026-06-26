@@ -1,0 +1,180 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* 🌌 SINGLE UNIFORM BACKGROUND */
+body{
+    background: linear-gradient(135deg,#0f172a,#1e293b,#0b1220);
+    color:#e5e7eb;
+}
+
+/* HEADER */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 25px;
+    position:fixed;
+    width:100%;
+    top:0;
+    background:rgba(15,23,42,0.85);
+    backdrop-filter: blur(10px);
+    z-index:1000;
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+.logo{
+    font-size:26px;
+    font-weight:bold;
+    background:linear-gradient(45deg,#38bdf8,#a78bfa);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+/* NAV */
+nav a{
+    color:#e5e7eb;
+    text-decoration:none;
+    margin:0 12px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* SECTIONS (ALL SAME STYLE) */
+section{
+    padding:110px 10%;
+    text-align:center;
+}
+
+/* SECTION TITLE (ALL SAME COLOR) */
+h2{
+    font-size:34px;
+    margin-bottom:25px;
+    color:#38bdf8;
+}
+
+/* CARD (GLOBAL STYLE FOR EVERYTHING) */
+.card{
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.1);
+    padding:25px;
+    margin:15px auto;
+    width:80%;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+    transition:0.3s;
+    color:#e5e7eb;
+}
+
+/* HOVER EFFECT */
+.card:hover{
+    transform:translateY(-10px);
+    background:rgba(56,189,248,0.12);
+    border-color:#38bdf8;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    width:80%;
+    margin:auto;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:15px;
+    background:rgba(0,0,0,0.4);
+    border-top:1px solid rgba(255,255,255,0.1);
+}
+
+/* HOME SECTION LAYOUT */
+.home{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:120px 10%;
+}
+
+/* CONTENT BOX */
+.home-content{
+    max-width:800px;
+}
+
+/* SMALL TEXT */
+.tagline{
+    font-size:20px;
+    color:#94a3b8;
+}
+
+/* NAME */
+.home-content h1{
+    font-size:65px;
+    background:linear-gradient(45deg,#38bdf8,#a78bfa);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    margin:10px 0;
+}
+
+/* TITLE */
+.home-content h3{
+    font-size:22px;
+    color:#e5e7eb;
+    margin-bottom:15px;
+}
+
+/* DESCRIPTION */
+.desc{
+    font-size:18px;
+    color:#cbd5e1;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+/* BUTTONS */
+.home-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+/* BUTTON STYLE */
+.btn{
+    padding:12px 22px;
+    border-radius:30px;
+    text-decoration:none;
+    background:linear-gradient(45deg,#38bdf8,#a78bfa);
+    color:white;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* OUTLINE BUTTON */
+.btn.outline{
+    background:transparent;
+    border:1px solid #38bdf8;
+    color:#38bdf8;
+}
+
+.btn.outline:hover{
+    background:#38bdf8;
+    color:black;
+}
